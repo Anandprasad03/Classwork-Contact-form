@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('image2.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat; 
+    height: 100vh;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+header h1 {
+    margin-top: 8vh;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.first {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+input, textarea {
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.3);
+    color: white;
+    font-size: 1rem;
+}
+
+input[type="text"], 
+input[type="email"] {
+    width: 250px;
+    height: 40px;
+}
+
+textarea {
+    width: 90%;
+    max-width: 600px;
+    height: 180px;
+    resize: none;
+}
+
+::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.between {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.bottom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.send button {
+    padding: 10px 20px;
+    border-radius: 15px;
+    border: none;
+    background: purple;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.send button:hover {
+    background-color: rgb(107, 7, 128);
+    transform: scale(1.05);
+}
+
+input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+    margin: 20px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid white;
+    margin: 0 10px;
+}
+
+.divider span {
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+
+.last p {
+    margin-bottom: 10px;
+}
+
+/* Hide labels visually but keep them accessible */
+.visually-hidden {
+    position: absolute;
+    left: -9999px;
+}
